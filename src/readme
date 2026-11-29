@@ -1,0 +1,10 @@
+  less  src/convert_daily_questions.py 
+  ls
+  cd ../data/2
+  less ../data/merged_health_data.csv | cut -f1 -d "," |sort | wc
+  wc ../data/merged_answers.csv 
+  less ../data/merged_health_data.csv | cut -f2 -d"," | less
+  less ../data/merged_health_data.csv | cut -f2 -d"," | sort | uniq 
+  less ../data/merged_health_data.csv | cut -f2 -d"," | sort | uniq | wc
+  less ../data/merged_health_data.csv | cut -f1 -d"," | sort | uniq | wc
+  less ../data/merged_health_data.csv | grep 000
