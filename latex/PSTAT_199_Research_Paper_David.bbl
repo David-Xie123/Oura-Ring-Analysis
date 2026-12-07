@@ -1,0 +1,176 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Evans et~al.(2018)Evans, Bira, Gastelum, Weiss, and
+  Vanderford]{evans2018}
+T.~M. Evans, L.~Bira, J.~B. Gastelum, L.~T. Weiss, and N.~L. Vanderford.
+\newblock Evidence for a mental health crisis in graduate education.
+\newblock \emph{Nature Biotechnology}, 36\penalty0 (3):\penalty0 282--284,
+  2018.
+\newblock PMID 29509732.
+
+\bibitem[Shiffman et~al.(2008)Shiffman, Stone, and Hufford]{shiffman2008}
+S.~Shiffman, A.~A. Stone, and M.~R. Hufford.
+\newblock Ecological momentary assessment.
+\newblock \emph{Annual Review of Clinical Psychology}, 4:\penalty0 1--32, 2008.
+\newblock PMID 18652544.
+
+\bibitem[Wang et~al.(2014)Wang, Chen, Chen, Li, Harari, Tignor, Zhou, Ben-Zeev,
+  and Campbell]{wang2014}
+R.~Wang, F.~Chen, Z.~Chen, T.~Li, G.~Harari, S.~Tignor, X.~Zhou, D.~Ben-Zeev,
+  and A.~T. Campbell.
+\newblock {StudentLife}: assessing mental health, academic performance and
+  behavioral trends of college students using smartphones.
+\newblock In \emph{Proceedings of the 2014 ACM International Joint Conference
+  on Pervasive and Ubiquitous Computing (UbiComp '14)}, pages 3--14, Seattle,
+  WA, 2014. ACM.
+
+\bibitem[Sano et~al.(2018)Sano, Taylor, McHill, Phillips, Barger, Klerman, and
+  Picard]{sano2018}
+A.~Sano, S.~Taylor, A.~W. McHill, A.~J. Phillips, L.~K. Barger, E.~Klerman, and
+  R.~Picard.
+\newblock Identifying objective physiological markers and modifiable behaviors
+  for self-reported stress and mental health status using wearable sensors and
+  mobile phones: observational study.
+\newblock \emph{Journal of Medical Internet Research}, 20\penalty0
+  (6):\penalty0 e210, 2018.
+\newblock \doi{10.2196/jmir.9410}.
+
+\bibitem[Taylor et~al.(2020)Taylor, Jaques, Nosakhare, Sano, and
+  Picard]{taylor2020}
+S.~Taylor, N.~Jaques, E.~Nosakhare, A.~Sano, and R.~Picard.
+\newblock Personalized multitask learning for predicting tomorrow's mood,
+  stress, and health.
+\newblock \emph{IEEE Transactions on Affective Computing}, 2020.
+\newblock \doi{10.1109/TAFFC.2017.2784832}.
+
+\bibitem[Hall et~al.(2004)Hall, Vasko, Buysse, Ombao, Chen, Cashmere, Kupfer,
+  and Thayer]{hall2004}
+M.~Hall, R.~Vasko, D.~Buysse, H.~Ombao, Q.~Chen, J.~D. Cashmere, D.~Kupfer, and
+  J.~F. Thayer.
+\newblock Acute stress affects heart rate variability during sleep.
+\newblock \emph{Psychosomatic Medicine}, 66\penalty0 (1):\penalty0 56--62,
+  2004.
+\newblock \doi{10.1097/01.PSY.0000106884.58744.09}.
+
+\bibitem[Brosschot et~al.(2007)Brosschot, Van~Dijk, and Thayer]{brosschot2007}
+J.~F. Brosschot, E.~Van~Dijk, and J.~F. Thayer.
+\newblock Daily worry is related to low heart rate variability during waking
+  and the subsequent nocturnal sleep period.
+\newblock \emph{International Journal of Psychophysiology}, 63\penalty0
+  (1):\penalty0 39--47, 2007.
+\newblock \doi{10.1016/j.ijpsycho.2006.07.016}.
+
+\bibitem[Walker and van~der Helm(2009)]{walker2009}
+M.~P. Walker and E.~van~der Helm.
+\newblock Overnight therapy? {The} role of sleep in emotional brain processing.
+\newblock \emph{Psychological Bulletin}, 135\penalty0 (5):\penalty0 731--748,
+  2009.
+\newblock \doi{10.1037/a0016570}.
+
+\bibitem[Ben~Simon et~al.(2020)Ben~Simon, Rossi, Harvey, and
+  Walker]{bensimon2020}
+E.~Ben~Simon, A.~Rossi, A.~G. Harvey, and M.~P. Walker.
+\newblock Overanxious and underslept.
+\newblock \emph{Nature Human Behaviour}, 4\penalty0 (1):\penalty0 100--110,
+  2020.
+\newblock \doi{10.1038/s41562-019-0754-8}.
+
+\bibitem[Triantafillou et~al.(2019)Triantafillou, Saeb, Lattie, Mohr, and
+  Kording]{triantafillou2019}
+S.~Triantafillou, S.~Saeb, E.~G. Lattie, D.~C. Mohr, and K.~P. Kording.
+\newblock Relationship between sleep quality and mood: ecological momentary
+  assessment study.
+\newblock \emph{JMIR Mental Health}, 6\penalty0 (3):\penalty0 e12613, 2019.
+\newblock \doi{10.2196/12613}.
+
+\bibitem[Phillips et~al.(2017)Phillips, Clerx, O'Brien, Sano, Barger, Picard,
+  Lockley, Klerman, and Czeisler]{phillips2017}
+A.~J.~K. Phillips, W.~M. Clerx, C.~S. O'Brien, A.~Sano, L.~K. Barger, R.~W.
+  Picard, S.~W. Lockley, E.~B. Klerman, and C.~A. Czeisler.
+\newblock Irregular sleep/wake patterns are associated with poorer academic
+  performance and delayed circadian and sleep/wake timing.
+\newblock \emph{Scientific Reports}, 7:\penalty0 3216, 2017.
+\newblock \doi{10.1038/s41598-017-03171-4}.
+
+\bibitem[Curran and Bauer(2011)]{curran2011}
+P.~J. Curran and D.~J. Bauer.
+\newblock The disaggregation of within-person and between-person effects in
+  longitudinal models of change.
+\newblock \emph{Annual Review of Psychology}, 62:\penalty0 583--619, 2011.
+\newblock \doi{10.1146/annurev.psych.093008.100356}.
+
+\bibitem[Fisher et~al.(2018)Fisher, Medaglia, and Jeronimus]{fisher2018}
+A.~J. Fisher, J.~D. Medaglia, and B.~F. Jeronimus.
+\newblock Lack of group-to-individual generalizability is a threat to human
+  subjects research.
+\newblock \emph{Proceedings of the National Academy of Sciences of the United
+  States of America}, 115\penalty0 (27):\penalty0 E6106--E6115, 2018.
+\newblock \doi{10.1073/pnas.1711978115}.
+
+\bibitem[Pinkerton et~al.(2026)Pinkerton, Guo, and Qu]{smiles2026}
+C.~Pinkerton, Y.~Guo, and A.~Qu.
+\newblock Daily step count modifies the association between emotional distress
+  and nightly heart rate variability: a prospective wearable cohort study.
+\newblock Unpublished manuscript., 2026.
+
+\bibitem[Rim et~al.(2025)Rim, Xu, Tang, Jimah, Guo, and Qu]{rim2025}
+J.~Rim, Q.~Xu, X.~Tang, T.~Jimah, Y.~Guo, and A.~Qu.
+\newblock Heterogeneous effects of physical activity on physiological stress
+  during pregnancy.
+\newblock \emph{PLOS Digital Health}, 4:\penalty0 e0000837, 2025.
+\newblock PMID 41124169.
+
+\bibitem[de~Zambotti et~al.(2019)de~Zambotti, Rosas, Colrain, and
+  Baker]{dezambotti2019}
+M.~de~Zambotti, L.~Rosas, I.~M. Colrain, and F.~C. Baker.
+\newblock The sleep of the ring: comparison of the {\=o}ura sleep tracker
+  against polysomnography.
+\newblock \emph{Behavioral Sleep Medicine}, 17\penalty0 (2):\penalty0 124--136,
+  2019.
+\newblock \doi{10.1080/15402002.2017.1300587}.
+
+\bibitem[Altini and Kinnunen(2021)]{altini2021}
+M.~Altini and H.~Kinnunen.
+\newblock The promise of sleep: a multi-sensor approach for accurate sleep
+  stage detection using the {Oura} ring.
+\newblock \emph{Sensors}, 21\penalty0 (13):\penalty0 4302, 2021.
+\newblock \doi{10.3390/s21134302}.
+
+\bibitem[Kinnunen et~al.(2020)Kinnunen, Rantanen, Kentt{\"a}, and
+  Koskim{\"a}ki]{kinnunen2020}
+H.~Kinnunen, A.~Rantanen, T.~Kentt{\"a}, and H.~Koskim{\"a}ki.
+\newblock Feasible assessment of recovery and cardiovascular health: accuracy
+  of nocturnal {HR} and {HRV} assessed via ring {PPG} in comparison to medical
+  grade {ECG}.
+\newblock \emph{Physiological Measurement}, 41\penalty0 (4):\penalty0 04NT01,
+  2020.
+\newblock PMID 32217820.
+
+\bibitem[Gaure(2013)]{gaure2013}
+S.~Gaure.
+\newblock {OLS} with multiple high dimensional category variables.
+\newblock \emph{Computational Statistics \& Data Analysis}, 66:\penalty0 8--18,
+  2013.
+\newblock \doi{10.1016/j.csda.2013.03.024}.
+
+\bibitem[Field and Welsh(2007)]{field2007}
+C.~A. Field and A.~H. Welsh.
+\newblock Bootstrapping clustered data.
+\newblock \emph{Journal of the Royal Statistical Society: Series B (Statistical
+  Methodology)}, 69\penalty0 (3):\penalty0 369--390, 2007.
+\newblock \doi{10.1111/j.1467-9868.2007.00593.x}.
+
+\bibitem[Benjamini and Hochberg(1995)]{benjamini1995}
+Y.~Benjamini and Y.~Hochberg.
+\newblock Controlling the false discovery rate: a practical and powerful
+  approach to multiple testing.
+\newblock \emph{Journal of the Royal Statistical Society: Series B
+  (Methodological)}, 57\penalty0 (1):\penalty0 289--300, 1995.
+\newblock \doi{10.1111/j.2517-6161.1995.tb02031.x}.
+
+\end{thebibliography}

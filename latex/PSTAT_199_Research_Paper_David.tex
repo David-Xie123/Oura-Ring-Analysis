@@ -1,0 +1,746 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{amssymb}
+\usepackage{float}
+\usepackage{caption}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\renewcommand{\arraystretch}{1.15}
+\usepackage[numbers,sort&compress]{natbib}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Nocturnal Heart Rate That Fails to Settle Marks Elevated Next-Day Emotional Distress: Evidence From Ring-Based Wearable Monitoring},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Nocturnal Heart Rate That Fails to Settle Indicates Increased Next-Day Emotional Distress: Evidence From Ring-Based Wearable Monitoring}
+\author{\textbf{David Xie} \\ Collaborator: Cadence Pinkerton \\ Supervisor: Annie Qu \\ Department of Applied Statistics and Probability, UC Santa Barbara}
+\date{}
+
+\begin{document}
+\maketitle
+
+\hypertarget{abstract}{%
+\section{Abstract}\label{abstract}}
+
+\textbf{Background:} Emotional distress is common among graduate students and changes from one day to the next. Consumer smart rings record sleep and overnight heart rate every night without effort from the wearer, which makes them a promising way to follow these changes. It is critical to know which of these nightly signals are linked to how a student feels the following day.
+
+\textbf{Objective:} To identify nightly ring-derived signals associated with next-day emotional distress within individual graduate students.
+
+\textbf{Methods:} In this paper, we used the Smart Momentary Interactive Longitudinal Evaluation Study (SMILES) dataset, which includes Oura Ring signals from graduate students and a daily 12-item ecological momentary assessment (EMA) from October 2024 to February 2025. A composite distress score (0--48) was computed from the 12 items. We related 32 nightly Oura summary signals and 19 signals derived from the raw nightly records, such as the overnight heart rate trend, to the following day\textquotesingle s composite distress score. Associations were estimated within persons, removing each participant\textquotesingle s mean and shared study-week and weekday effects, with participant-bootstrap CIs and false discovery rate (FDR) control.
+
+\textbf{Results:} Mean distress was 16.2 (SD 7.2). Fifteen of 32 nightly summary signals and 3 of 19 derived signals were associated with next-day distress at q \textless{} 0.05. The strongest was the overnight heart rate trend: after nights when heart rate failed to decline across sleep, distress was higher (r = 0.11, 95\% CI 0.05--0.17; same direction in 77\% of participants), independent of the sleep score and heart rate level. Nights shorter than 6 hours were followed by 1.3 points higher distress (r = 0.09). Lower sleep efficiency and sleep score, less REM and total sleep, and later-than-usual or irregular sleep timing were also followed by higher distress.
+
+\textbf{Conclusions:} A night in which heart rate fails to settle, and a night of short, poor, late or irregular sleep, are followed by a more distressed day. These nightly signals are promising targets for monitoring and for sleep-focused support of graduate students.
+
+\textbf{Keywords:} wearable devices; ecological momentary assessment;
+emotional distress; sleep; nocturnal heart rate; graduate students;
+within-person analysis
+
+\hypertarget{introduction}{%
+\section{Introduction}\label{introduction}}
+
+Graduate students report anxiety and depression at rates several times
+higher than the general population \cite{evans2018}. Their distress
+changes from day to day with deadlines, experiments and funding, and
+ecological momentary assessment (EMA), in which people rate their
+current state repeatedly in daily life, was developed to capture this
+variation \cite{shiffman2008}.
+
+Wearable devices add a passive view of the nights between those days.
+Smartphone and wrist-sensor studies of students have linked sleep and
+activity to self-reported stress and mood \cite{wang2014,sano2018}, and
+personalized models built on such data can forecast next-day mood and
+stress \cite{taylor2020}. Ring-based devices such as the Oura Ring now
+record sleep stages and overnight heart rate every night at low burden.
+
+Sleep is a strong candidate for shaping the next day. Acute stress
+before sleep alters autonomic activity across the night \cite{hall2004},
+and worry has been linked to cardiac activation that persists into sleep
+\cite{brosschot2007}, suggesting that the overnight course of heart
+rate, not only its average, carries information. Sleep supports
+overnight emotional processing \cite{walker2009}, experimental sleep
+loss raises next-day anxiety \cite{bensimon2020}, poorer sleep quality
+predicts worse next-day mood in daily-diary data
+\cite{triantafillou2019}, and irregular sleep timing in students is
+linked to poorer outcomes \cite{phillips2017}.
+
+Such effects are best studied within persons, because a pooled
+correlation mixes stable differences between people with changes within
+each person \cite{curran2011,fisher2018}. Building on an earlier
+analysis of this cohort \cite{smiles2026}, we asked one question: within
+each student, which signals from the night before are associated with
+emotional distress the next day?
+
+\hypertarget{methods}{%
+\section{Methods}\label{methods}}
+
+\hypertarget{participants-and-design}{%
+\subsection{Participants and design}\label{participants-and-design}}
+
+Data came from the Smart Momentary Interactive Longitudinal Evaluation
+Study (SMILES), a prospective cohort of STEM graduate students and
+postdoctoral scholars at a public university in the United States
+\cite{smiles2026}. Participants wore an Oura Ring Generation 3 and
+completed a daily EMA survey on a smartphone app between October 11,
+2024 and February 27, 2025. The study was approved by the university
+Institutional Review Board {[}protocol number to be added{]}, and all
+participants gave written informed consent. We analyzed participants
+with at least 10 surveys and linked ring data; two test accounts and one
+participant with a single survey were excluded.
+
+\hypertarget{emotional-distress}{%
+\subsection{Emotional distress}\label{emotional-distress}}
+
+Once a day, participants rated "How {[}emotion{]} do you feel right
+now?" for 12 emotions on a 5-point scale (not at all to a lot)
+\cite{rim2025}. Five items were positive (healthy, content, cheerful,
+excited, safe) and seven negative (tired, overwhelmed, lonely, sad,
+angry, worried, stressed). Each item was scored 0--4 with higher values
+meaning more distress, positive items reverse-scored, and summed into a
+composite distress score (0--48) \cite{smiles2026,rim2025}. As a check
+of response quality, we computed Pearson correlations among the 12
+items, each coded as feeling intensity, and Cronbach\textquotesingle s
+\(\alpha\).
+
+\hypertarget{nightly-ring-signals}{%
+\subsection{Nightly ring signals}\label{nightly-ring-signals}}
+
+The Oura Ring estimates sleep stages, heart rate and heart rate
+variability from accelerometry, temperature and photoplethysmography,
+and has been validated against polysomnography and electrocardiography
+\cite{dezambotti2019,altini2021,kinnunen2020}. For each night we used
+the main sleep period. Oura labels each night by its wake date, so for a
+survey on date D we used the sleep record labeled D: the night that
+ended that morning.
+
+\textbf{Summary signals (32).} These were the values Oura reports for
+that night: sleep durations (total, time in bed, deep, REM, light,
+awake), sleep efficiency, latency, restless periods and number of sleep
+periods; bedtime, wake time and sleep midpoint; the sleep score and its
+seven contributors; average and lowest heart rate, heart rate
+variability, breathing rate, temperature deviation, SpO2 and breathing
+disturbance index; and the four readiness contributors based on that
+night alone (previous night, body temperature, resting heart rate,
+recovery index). Readiness items that also summarize recent days or
+daytime activity (the readiness score, activity balance, previous-day
+activity, HRV balance and sleep balance) and the multi-day temperature
+trend were not used. Sources and definitions are listed in Appendix
+Table A1.
+
+\textbf{Derived signals (19).} These were computed from the raw series
+stored with each night\textquotesingle s sleep period and from each
+student\textquotesingle s recent sleep history: within-night heart rate
+and HRV dynamics, awakenings, sleep-stage transitions and movement,
+deviations of bedtime, midpoint and sleep length from the
+student\textquotesingle s previous 7 nights, and two thresholds (short
+sleep and a very late night). All 19 are defined in Appendix Table A2;
+the three that were significant are described below.
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Overnight heart rate trend (bpm per hour).} Oura stores heart
+  rate as 5-minute averages from bedtime to wake time. For each night we
+  fitted a least-squares line of heart rate against time since bedtime,
+  using every valid sample, and took its slope:
+\end{itemize}
+
+\[\text{trend} = \frac{\sum_{k} (t_k - \bar{t})(h_k - \bar{h})}{\sum_{k} (t_k - \bar{t})^{2}}\]
+
+where \(h_k\) is the \(k\)-th valid 5-minute heart rate (bpm) and
+\(t_k\) its time since bedtime (hours). Nights with fewer than six valid
+samples were set to missing. A negative trend means heart rate fell
+across the night, the usual pattern; a trend near zero or positive means
+it failed to settle.
+
+\begin{itemize}
+\item
+  \emph{Short sleep (yes/no).} A night was coded 1 when total sleep time
+  (light + deep + REM) was under 6 hours, and 0 otherwise.
+\item
+  \emph{Irregular bedtime (hours).} The absolute difference between that
+  night\textquotesingle s bedtime and the student\textquotesingle s mean
+  bedtime over the previous 7 nights (at least 4 nights required), so an
+  unusually early and an unusually late bedtime both count as irregular.
+\end{itemize}
+
+One duplicated nightly record was removed and SpO2 readings of 0\% were
+treated as missing. No imputation was performed.
+
+\hypertarget{statistical-analysis}{%
+\subsection{Statistical analysis}\label{statistical-analysis}}
+
+\textbf{Analytic sample.} Each analysis used the survey days on which
+both the signal x and the distress score y were present, from
+participants with at least 10 such days. Each survey day was labeled
+with its participant, its study week (whole weeks since Monday, October
+7, 2024) and its weekday (Monday to Sunday).
+
+\textbf{Removing participant, study-week and weekday effects.} Distress
+and each signal were modeled as the sum of three fixed effects and a
+residual:
+
+\[y_{it} = \alpha_i + \gamma_{w(t)} + \delta_{d(t)} + \tilde{y}_{it}\]
+
+where \(y_{it}\) is the value for participant \(i\) on survey day \(t\),
+\(\alpha_i\) is that participant\textquotesingle s usual level,
+\(\gamma_{w(t)}\) is the shared effect of the study week containing day
+\(t\) (for example, an examination week), and \(\delta_{d(t)}\) is the
+shared effect of its weekday. The residual \(\tilde{y}_{it}\) is the
+part of that day\textquotesingle s value not explained by who the
+student is, which week of the term it was, or which day of the week. It
+equals the residual of a least-squares regression of \(y\) on indicator
+variables for participant, study week and weekday.
+
+Because participants did not respond in every week, the three sets of
+effects overlap and cannot be removed in a single pass. We therefore
+used the method of alternating projections \cite{gaure2013}. Starting
+from the raw values, we (1) subtracted each
+participant\textquotesingle s mean, (2) subtracted each study
+week\textquotesingle s mean from the result, and (3) subtracted each
+weekday\textquotesingle s mean, and repeated this cycle until no value
+changed by more than \(10^{-10}\). The result has a mean of zero within
+every participant, every study week and every weekday at the same time,
+and equals the least-squares residual above. The same procedure, on the
+same days, was applied separately to the signal \(x\), giving
+\(\tilde{x}_{it}\).
+
+\textbf{Within-person correlation.} The residuals of all participants
+were pooled into a single correlation:
+
+\[r_{\text{within}} = \frac{\sum_{i}\sum_{t} \tilde{x}_{it}\,\tilde{y}_{it}}{\sqrt{\sum_{i}\sum_{t} \tilde{x}_{it}^{2}\;\sum_{i}\sum_{t} \tilde{y}_{it}^{2}}}\]
+
+where \(i\) indexes participants and \(t\) survey days. Because the
+residuals already have a mean of zero, this is the ordinary Pearson
+correlation of \(\tilde{x}\) and \(\tilde{y}\). In practice, three sums
+were computed for each participant (\(\sum\tilde{x}\tilde{y}\),
+\(\sum\tilde{x}^2\) and \(\sum\tilde{y}^2\)) and then added across
+participants. Participants therefore contribute in proportion to their
+number of days and to how much their own values varied from day to day.
+A positive r\_within means that after a night when a
+student\textquotesingle s signal was higher than expected for that
+student, week and weekday, the student\textquotesingle s distress was
+also higher than expected; it does not compare students with one
+another.
+
+Effects in distress points are the matching within-person regression
+slope, \(b = \sum\tilde{x}\tilde{y} / \sum\tilde{x}^2\) (points per unit
+of the signal), reported per hour, per standard deviation or, for short
+sleep, for a short night versus a night of 6 hours or more. As a check
+that the pooled estimate was not driven by a few participants, we also
+computed each participant\textquotesingle s own correlation and report
+the percentage of participants whose correlation had the same sign as
+r\_within.
+
+\textbf{Inference.} Days from the same participant are not independent,
+so inference used a participant-level bootstrap with 2,000 resamples
+\cite{field2007}: 30 participants were drawn with replacement, keeping
+all of each participant\textquotesingle s days together, and r\_within
+was recomputed from the drawn participants\textquotesingle{} sums. The
+95\% CI is the 2.5th to 97.5th percentile of the 2,000 estimates, and
+the two-sided p value is twice the smaller of the shares of estimates at
+or below zero and at or above zero (reported as p \textless{} 0.001 when
+no estimate crossed zero). Fixed effects were estimated once in the full
+sample and not re-estimated within each resample; study week and weekday
+together explained only about 2\% of within-person variation in
+distress.
+
+\textbf{Multiple testing and further checks.} The Benjamini--Hochberg
+procedure \cite{benjamini1995} controlled the false discovery rate
+separately within the 32 summary signals and the 19 derived signals; q
+\textless{} 0.05 was called significant. For the heart rate trend and
+bedtime irregularity we also partialled out other same-night signals.
+Analyses used Python with NumPy and pandas; the code is in
+src/paper\_v2\_results.py {[}code repository to be added{]}.
+
+\hypertarget{results}{%
+\section{Results}\label{results}}
+
+\hypertarget{sample}{%
+\subsection{Sample}\label{sample}}
+
+Thirty participants completed 1,835 daily surveys (median 66 per
+participant, IQR 30--86, range 15--135). Ring data were present for 86\%
+of survey nights. Mean distress was 16.2 (SD 7.2); half of its variance
+lay between participants (intraclass correlation 0.50), and the other
+half was day-to-day variation within each student (Table 1).
+
+\textbf{Table 1.} Descriptive statistics across survey days (1,835 days,
+30 participants).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.6892}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.2838}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Measure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean (SD) or \%
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Emotional distress (0--48) & 16.2 (7.2) \\
+Overnight heart rate trend (bpm/h) & -0.54 (0.97) \\
+Lowest night heart rate (bpm) & 56.0 (6.8) \\
+Total sleep (h) & 7.1 (1.3) \\
+Nights \textless{} 6 h of sleep & 18.2\% \\
+Sleep efficiency (\%) & 87.9 (5.9) \\
+REM sleep (min) & 99.5 (29.6) \\
+Deep sleep (min) & 88.3 (24.1) \\
+Oura sleep score & 76.1 (10.4) \\
+Bedtime (clock time) & 00:33 (SD 2.2 h) \\
+Bedtime difference from previous 7 nights (h) & 0.97 (0.95) \\
+\end{longtable}
+
+Heart rate usually declined by about half a beat per minute per hour of
+sleep, but the trend was flat or rising on about a quarter of nights.
+
+\hypertarget{ema-response-quality}{%
+\subsection{EMA response quality}\label{ema-response-quality}}
+
+The 12 items behaved as a coherent mood measure (Figure 1). Negative
+feelings correlated strongly with each other (stressed--worried r =
+0.82, stressed--overwhelmed r = 0.79), positive feelings did the same
+(cheerful--excited r = 0.72), and the two sets moved in opposite
+directions. Within persons, all 35 positive--negative item pairs were
+negatively correlated. Internal consistency was good
+(Cronbach\textquotesingle s \(\alpha\) = 0.83).
+
+\includegraphics[width=0.95\textwidth,height=\textheight]{figures/fig1_ema_item_correlations.png}
+
+SMILES cohort, Oct 2024--Feb 2025 \(\cdot\) 1,835 survey days from 30
+participants \(\cdot\) data/merged\_answers.csv
+
+\textbf{Figure 1.} Correlations among the 12 EMA items, each coded as
+feeling intensity. Blue: items that rise and fall together; orange:
+items that move in opposite directions; darker = stronger.
+
+\hypertarget{nightly-signals-and-next-day-distress}{%
+\subsection{Nightly signals and next-day
+distress}\label{nightly-signals-and-next-day-distress}}
+
+Fifteen of 32 nightly summary signals and 3 of 19 derived signals were
+associated with next-day distress at q \textless{} 0.05 (Figure 2, Table
+2). All associations were small (\textbar r\textbar{} = 0.05--0.12) and
+fell into three groups:
+
+\begin{itemize}
+\item
+  \textbf{Overnight heart rate.} The strongest association was the heart
+  rate trend: after nights when heart rate declined less than usual, or
+  rose, distress was higher (r = 0.11, 95\% CI 0.05--0.17), in the same
+  direction for 77\% of participants. One SD flatter trend (about 1
+  bpm/h) was followed by 0.7 points more distress. The association held
+  after partialling out the sleep score, heart rate level and heart rate
+  variability (r = 0.11) and, more modestly, sleep length, bedtime and
+  efficiency (r = 0.09).
+\item
+  \textbf{Sleep quantity and quality.} Nights under 6 hours were
+  followed by 1.3 points higher distress (r = 0.09). Lower sleep
+  efficiency, sleep score and readiness previous-night contributor (each
+  r \(\approx\) -0.10), less REM sleep (r = -0.08) and less
+  total sleep (r = -0.07) were also followed by higher distress,
+  consistent in 67--77\% of participants.
+\item
+  \textbf{Sleep timing.} A later sleep midpoint (r = 0.12), bedtime (r =
+  0.11) and wake time (r = 0.09) than the student\textquotesingle s
+  usual were followed by higher distress; a midpoint 1 hour later than
+  usual was followed by about 0.5 points more distress. Irregular timing
+  mattered too: each hour that bedtime differed from the
+  student\textquotesingle s previous-week average, earlier or later, was
+  followed by 0.3 points more distress (r = 0.06, 95\% CI 0.02--0.11;
+  67\% of participants), and this held after accounting for whether
+  bedtime was later or earlier than usual (r = 0.07).
+\end{itemize}
+
+Other nightly physiological summaries, including average and lowest
+heart rate, breathing rate and SpO2, were not significantly associated
+with next-day distress.
+
+\includegraphics[width=0.95\textwidth,height=\textheight]{figures/fig2_nightly_signals.png}
+
+SMILES cohort, Oct 2024--Feb 2025 \(\cdot\) 30 participants, about 1,580
+survey nights \(\cdot\) results/paper\_v2/figure2\_forest\_data.csv
+(src/paper\_v2\_results.py)
+
+\textbf{Figure 2.} Within-person correlations between night-before ring
+signals and next-day emotional distress, removing participant,
+study-week and weekday effects. Blue: derived signals significant at FDR
+q \textless{} 0.05 (among 19); filled grey: Oura summary signals
+significant at FDR q \textless{} 0.05 (among 32); open: non-significant
+reference signals.
+
+\textbf{Table 2.} Key nightly signals and next-day distress. r =
+within-person correlation adjusted for calendar effects; 95\% CI from
+2,000 participant-bootstrap resamples; distress change on the 0--48
+scale.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2358}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1870}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0894}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2520}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2195}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Signal (night before)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+r (95\% CI)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+q
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Participants, same direction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Next-day distress change
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Overnight heart rate trend & 0.11 (0.05, 0.17) & \textless{} 0.001 &
+77\% & +0.7 per SD (1 bpm/h) \\
+Short sleep (\textless{} 6 h) & 0.09 (0.05, 0.13) & \textless{} 0.001 &
+69\% & +1.3 vs \(\geq\) 6 h \\
+Irregular bedtime & 0.06 (0.02, 0.11) & 0.025 & 67\% & +0.3 per hour
+from usual \\
+Sleep midpoint (later) & 0.12 (0.05, 0.18) & \textless{} 0.001 & 60\% &
++0.5 per hour \\
+Sleep score & -\(0.10 (\)-0.15, -0.06) & \textless{} 0.001 &
+77\% & -0.6 per SD (10 points) \\
+Sleep efficiency & -\(0.10 (\)-0.16, -0.05) & \textless{} 0.001 & 70\% & -0.6 per SD (6\%) \\
+REM sleep & -\(0.08 (\)-0.13, -0.03) & 0.005 & 67\% & -0.5
+per SD (30 min) \\
+Total sleep & -\(0.07 (\)-0.12, -0.01) & 0.025 & 70\% &
+-0.3 per hour \\
+\end{longtable}
+
+\hypertarget{discussion}{%
+\section{Discussion}\label{discussion}}
+
+Within individual graduate students, the night before carried
+information about the next day\textquotesingle s emotional distress. The
+clearest nightly marker was the time course of heart rate across sleep:
+when heart rate failed to settle, the following day was more distressed.
+Short, poor-quality and later-than-usual sleep were also followed by
+higher distress.
+
+The overnight heart rate trend is a new and simple signal. It can be
+computed from the 5-minute heart rate series that the ring already
+records, and it carried information beyond Oura\textquotesingle s own
+sleep score and the night\textquotesingle s average or lowest heart
+rate. A night in which heart rate stays elevated may reflect continued
+physiological arousal during sleep, consistent with laboratory work
+showing that stress and worry alter cardiac activity through the night
+\cite{hall2004,brosschot2007}. Because the signal depends on the shape
+of the night rather than its level, it is naturally personal: each
+student is compared with their own usual nights.
+
+The sleep findings agree with experimental and diary evidence that sleep
+loss and poor sleep worsen next-day mood and anxiety
+\cite{walker2009,bensimon2020,triantafillou2019}. Short sleep showed a
+threshold-like pattern: nights under 6 hours, about one in five, were
+followed by 1.3 points more distress. Later-than-usual timing mattered,
+and so did irregularity: a bedtime that departed from the
+student\textquotesingle s recent routine in either direction was
+followed by more distress. Both are in line with evidence that irregular
+sleep schedules are linked to poorer outcomes in students
+\cite{phillips2017}. These are practical, modifiable targets: a
+consistent schedule and protected sleep opportunity before demanding
+days.
+
+The effects were small for any single night, as expected for daily data
+with many influences on mood. Their value lies in consistency: most
+participants showed the same direction, and the signals come at no cost
+to the student. Combined over many nights and with other information,
+they could help flag periods when support is most useful.
+
+\hypertarget{limitations-and-future-directions}{%
+\section{Limitations and future
+directions}\label{limitations-and-future-directions}}
+
+This was an observational study, so the associations do not establish
+that nightly sleep causes next-day distress. Survey completion time was
+not recorded, so the exact interval between waking and rating is
+unknown. The derived signals came from an exploratory screen and need
+confirmation in an independent sample. The cohort was small (30
+participants) and drawn from one university.
+
+Future work should confirm the overnight heart rate trend and
+short-sleep threshold in larger and more diverse samples, record the
+time of each survey, and test whether sleep-focused interventions, such
+as stable bedtimes, reduce next-day distress in students.
+
+\hypertarget{conclusions}{%
+\section{Conclusions}\label{conclusions}}
+
+Ring-based monitoring identified nightly signals that are followed by changes in a student\textquotesingle s emotional distress. It is found that a night in which heart rate fails to settle is followed by a more distressed day. Nights shorter than 6 hours, and nights of lower efficiency or less REM sleep, are followed by higher distress. Going to sleep later than usual, or at an irregular time, is followedby higher distress. These signals are recorded passively every night and are promising targets for monitoring student wellbeing and for sleep-focused support.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\hypertarget{appendix}{%
+\section{Appendix}\label{appendix}}
+
+All signals refer to the night before the survey: for a survey on date
+D, the Oura records labeled D (Oura labels a night by its wake date).
+Where a person had several sleep records for that date, the main period
+was used: the longest record of type long\_sleep. Raw Oura exports are
+in data/; the analysis tables are built by
+src/distress\_signals\_data.py (summary signals) and
+src/distress\_signals\_extended.py (derived signals). \(\checkmark\) =
+significant at FDR q \textless{} 0.05 for next-day distress.
+
+\textbf{Table A1.} The 32 nightly summary signals.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2460}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3095}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3889}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.0476}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Signal (variable)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source file
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+q \textless{} 0.05
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Average HRV (night\_hrv) & sleep\_2024-10-11\_2025-02-28.csv,
+average\_hrv & Mean heart rate variability (RMSSD, ms) over the sleep
+period & \\
+Average heart rate (night\_avg\_hr) & sleep file, average\_heart\_rate &
+Mean heart rate during sleep (bpm) & \\
+Lowest heart rate (night\_lowest\_hr) & sleep file, lowest\_heart\_rate
+& Lowest 5-minute average heart rate during sleep (bpm) & \\
+Breathing rate (night\_breath) & sleep file, average\_breath & Mean
+breaths per minute during sleep & \\
+Total sleep (night\_total\_sleep\_h) & sleep file,
+total\_sleep\_duration & Light + deep + REM sleep (seconds, converted to
+hours) & \(\checkmark\) \\
+Time in bed (night\_time\_in\_bed\_h) & sleep file, time\_in\_bed &
+Bedtime to wake time (hours) & \\
+Deep sleep (night\_deep\_min) & sleep file, deep\_sleep\_duration &
+Minutes of deep sleep & \\
+REM sleep (night\_rem\_min) & sleep file, rem\_sleep\_duration & Minutes
+of REM sleep & \(\checkmark\) \\
+Light sleep (night\_light\_min) & sleep file, light\_sleep\_duration &
+Minutes of light sleep & \\
+Time awake in bed (night\_awake\_min) & sleep file, awake\_time &
+Minutes awake between bedtime and wake time & \(\checkmark\) \\
+Sleep efficiency (night\_efficiency) & sleep file, efficiency & Total
+sleep as \% of time in bed & \(\checkmark\) \\
+Sleep latency (night\_latency\_min) & sleep file, latency & Minutes from
+bedtime to falling asleep & \\
+Restless periods (night\_restless\_periods) & sleep file,
+restless\_periods & Number of restless periods Oura detected & \\
+Bedtime (night\_bedtime\_h) & sleep file, bedtime\_start & Local clock
+time of going to bed, in hours from midnight (23:30 = -0.5, 01:15 =
+1.25) & \(\checkmark\) \\
+Wake time (night\_waketime\_h) & sleep file, bedtime\_end & Local clock
+time of getting up, in hours from midnight & \(\checkmark\) \\
+Sleep midpoint (night\_midpoint\_h) & sleep file, computed & Average of
+bedtime and wake time (hours from midnight) & \(\checkmark\) \\
+Number of sleep periods (night\_n\_sleep\_periods) & sleep file,
+computed & Number of sleep records of any type (main sleep, short
+sleeps, naps) labeled with that date & \(\checkmark\) \\
+Temperature deviation (night\_temp\_deviation) & sleep file,
+readiness.temperature\_deviation & Skin temperature during sleep minus
+the person\textquotesingle s baseline (\(^\circ\)C) & \\
+Readiness: previous night (night\_rd\_previous\_night) & sleep file,
+readiness.contributors & Oura\textquotesingle s 1--100 rating of last
+night\textquotesingle s sleep for recovery & \(\checkmark\) \\
+Readiness: body temperature (night\_rd\_body\_temperature) & sleep file,
+readiness.contributors & 1--100 rating of how close last
+night\textquotesingle s temperature was to baseline (lower = larger
+deviation) & \(\checkmark\) \\
+Readiness: resting heart rate (night\_rd\_resting\_heart\_rate) & sleep
+file, readiness.contributors & 1--100 rating of last
+night\textquotesingle s lowest heart rate relative to baseline & \\
+Readiness: recovery index (night\_rd\_recovery\_index) & sleep file,
+readiness.contributors & 1--100 rating of how early in the night heart
+rate reached its low point & \\
+Sleep score (night\_sleep\_score) & flattened\_dailySleep.csv (from
+dailysleep\_2024-10-11\_2025-02-28.csv), score & Oura\textquotesingle s
+overall 1--100 sleep score for the night & \(\checkmark\) \\
+Sleep score: total sleep (night\_ss\_total\_sleep) & daily sleep file,
+contrib\_total\_sleep & 1--100 rating of total sleep amount &
+\(\checkmark\) \\
+Sleep score: efficiency (night\_ss\_efficiency) & daily sleep file,
+contrib\_efficiency & 1--100 rating of sleep efficiency &
+\(\checkmark\) \\
+Sleep score: REM (night\_ss\_rem\_sleep) & daily sleep file,
+contrib\_rem\_sleep & 1--100 rating of REM amount & \(\checkmark\) \\
+Sleep score: deep sleep (night\_ss\_deep\_sleep) & daily sleep file,
+contrib\_deep\_sleep & 1--100 rating of deep sleep amount & \\
+Sleep score: latency (night\_ss\_latency) & daily sleep file,
+contrib\_latency & 1--100 rating of time to fall asleep & \\
+Sleep score: restfulness (night\_ss\_restfulness) & daily sleep file,
+contrib\_restfulness & 1--100 rating of undisturbed sleep (wake-ups,
+movement) & \\
+Sleep score: timing (night\_ss\_timing) & daily sleep file,
+contrib\_timing & 1--100 rating of how well the sleep midpoint fits the
+recommended night-time window & \(\checkmark\) \\
+SpO2 (night\_spo2) & dailyspo2\_2024-10-11\_2025-02-28.csv,
+spo2\_percentage.average & Average blood oxygen saturation during sleep
+(\%); 0\% readings treated as missing & \\
+Breathing disturbance index (night\_breathing\_disturbance) & daily SpO2
+file, breathing\_disturbance\_index & Oura\textquotesingle s index of
+breathing irregularities during sleep & \\
+\end{longtable}
+
+\textbf{Table A2.} The 19 derived nightly signals, computed in
+src/distress\_signals\_extended.py from the main sleep record in
+sleep\_2024-10-11\_2025-02-28.csv. Its raw series are heart\_rate and
+hrv (5-minute averages from bedtime to wake time; missing samples left
+empty), sleep\_phase\_5\_min (one character per 5 minutes: 1 deep, 2
+light, 3 REM, 4 awake) and movement\_30\_sec (one character per 30
+seconds: 1 = still to 4 = restless). "Core sleep" = the hypnogram from
+the first to the last asleep epoch (1--3). "Previous 7 nights" = the 7
+calendar nights before this one, requiring at least 4 with data.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3182}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.6023}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.0682}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Signal (variable)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Calculation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+q \textless{} 0.05
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Overnight heart rate trend (night\_hr\_slope) & Least-squares slope of
+5-minute heart rate on hours since bedtime (bpm/h); at least 6 valid
+samples & \(\checkmark\) \\
+Heart rate dip (night\_hr\_dip\_pct) & (mean 5-minute heart rate \(-\)
+lowest) \(\div\) mean \(\times\) 100 (\%); at least 6 samples & \\
+Timing of lowest heart rate (night\_lowest\_hr\_frac) & Position of the
+lowest 5-minute heart rate in the night (0 = bedtime, 1 = wake time)
+& \\
+Within-night HRV variability (night\_hrv\_sd\_within) & Standard
+deviation of the 5-minute HRV values (ms); at least 6 samples & \\
+HRV late minus early (night\_hrv\_late\_minus\_early) & Mean HRV in the
+last third of the night minus the first third (ms); each third needs at
+least 2 samples & \\
+Awakenings (night\_n\_awakenings) & Number of separate awake bouts (runs
+of 4s) within core sleep & \\
+Wake after sleep onset (night\_waso\_min) & Awake epochs within core
+sleep \(\times\) 5 (minutes) & \\
+Stage transitions (night\_n\_transitions) & Number of changes between
+stages within core sleep \(\div\) hours asleep (minimum 0.5 h) & \\
+REM latency (night\_rem\_latency\_min) & Minutes from sleep onset to the
+first REM epoch & \\
+Deep sleep in first half (night\_deep\_first\_half\_frac) & Share of
+deep-sleep epochs falling in the first half of core sleep & \\
+Mean movement (night\_movement\_mean) & Mean of the 30-second movement
+codes (1--4); at least 20 epochs & \\
+Restless fraction (night\_restless\_frac) & Share of 30-second epochs
+with movement code 3 or 4 & \\
+Bedtime deviation (night\_bedtime\_dev) & Bedtime minus mean bedtime of
+the previous 7 nights (hours; positive = later than usual) & \\
+Irregular bedtime (night\_bedtime\_absdev) & Absolute value of the
+bedtime deviation (hours; earlier or later both count) &
+\(\checkmark\) \\
+Midpoint deviation (night\_midpoint\_dev) & Sleep midpoint minus mean
+midpoint of the previous 7 nights (hours) & \\
+Irregular midpoint (night\_midpoint\_absdev) & Absolute value of the
+midpoint deviation (hours) & \\
+Sleep length deviation (night\_sleep\_dev\_h) & Total sleep minus mean
+total sleep of the previous 7 nights (hours) & \\
+Short sleep (night\_short\_sleep) & 1 if total sleep (light + deep +
+REM) \textless{} 6 hours, else 0 & \(\checkmark\) \\
+Very late night (night\_late\_night) & 1 if bedtime is at least 2 hours
+later than the person\textquotesingle s median bedtime over the study,
+else 0 & \\
+\end{longtable}
+
+\end{document}
