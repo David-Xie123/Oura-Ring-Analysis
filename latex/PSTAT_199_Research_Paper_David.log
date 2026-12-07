@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.9.18)  6 DEC 2026 23:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.9.18)  6 DEC 2026 23:26
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -682,7 +682,7 @@ File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 d/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}{C:/Users/david/Ap
 pData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}] [2]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 179.
+(Font)              <10.95> on input line 136.
  [3{C:/Users/david/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.e
 nc}{C:/Users/david/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{
 C:/Users/david/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}{
@@ -692,10 +692,10 @@ C:/Users/david/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}]
 File: figures/fig1_ema_item_correlations.png Graphic file (type png)
 <use figures/fig1_ema_item_correlations.png>
 Package pdftex.def Info: figures/fig1_ema_item_correlations.png  used on input 
-line 387.
+line 242.
 (pdftex.def)             Requested size: 446.26836pt x 403.7666pt.
  [6]
-Overfull \hbox (8.83179pt too wide) in paragraph at lines 389--391
+Overfull \hbox (8.83179pt too wide) in paragraph at lines 244--245
 []\T1/lmr/m/n/10.95 (-20) SMILES co-hort, Oct 2024--Feb 2025 $\OMS/lmsy/m/n/10.
 95 ^^A$ \T1/lmr/m/n/10.95 (-20) 1,835 sur-vey days from 30 par-tic-i-pants $\OM
 S/lmsy/m/n/10.95 ^^A$ \T1/lmr/m/n/10.95 (-20) data/merged_answers.csv 
@@ -705,11 +705,11 @@ S/lmsy/m/n/10.95 ^^A$ \T1/lmr/m/n/10.95 (-20) data/merged_answers.csv
 <figures/fig2_nightly_signals.png, id=117, 1349.04pt x 1116.17pt>
 File: figures/fig2_nightly_signals.png Graphic file (type png)
 <use figures/fig2_nightly_signals.png>
-Package pdftex.def Info: figures/fig2_nightly_signals.png  used on input line 4
-38.
+Package pdftex.def Info: figures/fig2_nightly_signals.png  used on input line 2
+65.
 (pdftex.def)             Requested size: 446.25497pt x 369.22287pt.
 
-Underfull \hbox (badness 1215) in paragraph at lines 440--443
+Underfull \hbox (badness 1215) in paragraph at lines 267--268
 []\T1/lmr/m/n/10.95 (+20) SMILES co-hort, Oct 2024--Feb 2025 $\OMS/lmsy/m/n/10.
 95 ^^A$ \T1/lmr/m/n/10.95 (+20) 30 par-tic-i-pants, about 1,580 sur-vey nights 
 $\OMS/lmsy/m/n/10.95 ^^A$ \T1/lmr/m/n/10.95 (+20) re-
@@ -717,64 +717,64 @@ $\OMS/lmsy/m/n/10.95 ^^A$ \T1/lmr/m/n/10.95 (+20) re-
 
 [8 <./figures/fig2_nightly_signals.png (PNG copy)>] [9]
 (PSTAT_199_Research_Paper_David.bbl [10] [11])
-Overfull \hbox (9.45865pt too wide) in paragraph at lines 604--604
+Overfull \hbox (9.45865pt too wide) in paragraph at lines 377--377
 \T1/lmr/m/n/10.95 (-20) (night_time_in_bed_h)|  
  []
 
 
-Overfull \hbox (8.27318pt too wide) in paragraph at lines 618--618
+Overfull \hbox (8.27318pt too wide) in paragraph at lines 391--391
 \T1/lmr/m/n/10.95 (-20) (night_restless_periods)|  
  []
 
 
-Overfull \hbox (11.4027pt too wide) in paragraph at lines 627--627
+Overfull \hbox (11.4027pt too wide) in paragraph at lines 400--400
 \T1/lmr/m/n/10.95 (-20) (night_n_sleep_periods)|  
  []
 
 
-Overfull \hbox (7.66447pt too wide) in paragraph at lines 630--630
+Overfull \hbox (7.66447pt too wide) in paragraph at lines 403--403
 \T1/lmr/m/n/10.95 (-20) (night_temp_deviation)|  
  []
 
 
-Overfull \hbox (22.08571pt too wide) in paragraph at lines 633--633
+Overfull \hbox (22.08571pt too wide) in paragraph at lines 406--406
 \T1/lmr/m/n/10.95 (-20) (night_rd_previous_night)|  
  []
 
 
-Overfull \hbox (39.96512pt too wide) in paragraph at lines 636--636
+Overfull \hbox (39.96512pt too wide) in paragraph at lines 409--409
 \T1/lmr/m/n/10.95 (-20) (night_rd_body_temperature)|  
  []
 
 
-Overfull \hbox (41.52711pt too wide) in paragraph at lines 640--640
+Overfull \hbox (41.52711pt too wide) in paragraph at lines 413--413
 \T1/lmr/m/n/10.95 (-20) (night_rd_resting_heart_rate)|  
  []
 
 
-Overfull \hbox (22.94472pt too wide) in paragraph at lines 643--643
+Overfull \hbox (22.94472pt too wide) in paragraph at lines 416--416
 \T1/lmr/m/n/10.95 (-20) (night_rd_recovery_index)|  
  []
 
 
-Overfull \hbox (1.8821pt too wide) in paragraph at lines 649--649
+Overfull \hbox (1.8821pt too wide) in paragraph at lines 422--422
 \T1/lmr/m/n/10.95 (-20) (night_ss_total_sleep)|  
  []
 
 
-Overfull \hbox (1.28572pt too wide) in paragraph at lines 657--657
+Overfull \hbox (1.28572pt too wide) in paragraph at lines 430--430
 \T1/lmr/m/n/10.95 (-20) (night_ss_deep_sleep)|  
  []
 
 
-Overfull \hbox (39.67857pt too wide) in paragraph at lines 670--670
+Overfull \hbox (39.67857pt too wide) in paragraph at lines 443--443
 \T1/lmr/m/n/10.95 (-20) (night_breathing_disturbance)|  
  []
 
 [12]
 ignored error: Infinite glue shrinkage found in box being split [13]
 ignored error: Infinite glue shrinkage found in box being split [14]
-Overfull \hbox (5.42932pt too wide) in paragraph at lines 711--711
+Overfull \hbox (5.42932pt too wide) in paragraph at lines 484--484
 \T1/lmr/m/n/10.95 (-20) (night_hrv_late_minus_early)|  
  []
 
@@ -807,7 +807,7 @@ Users/david/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/
 Users/david/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/U
 sers/david/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/ms
 am10.pfb>
-Output written on PSTAT_199_Research_Paper_David.pdf (16 pages, 611815 bytes).
+Output written on PSTAT_199_Research_Paper_David.pdf (16 pages, 611816 bytes).
 PDF statistics:
  304 PDF objects out of 1000 (max. 8388607)
  73 named destinations out of 1000 (max. 500000)
